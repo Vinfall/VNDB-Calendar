@@ -1,29 +1,5 @@
 [
   {
-    "vid": "v47121",
-    "id": "r113206",
-    "released": "2026-11-14",
-    "title": "Unexpected Consequences"
-  },
-  {
-    "vid": "v63753",
-    "id": "r167699",
-    "released": "2026-11-14",
-    "title": "Lastrip"
-  },
-  {
-    "vid": "v30132",
-    "id": "r167753",
-    "released": "2026-11-14",
-    "title": "Fate/Empire of Dirt -Stella Splendens-"
-  },
-  {
-    "vid": "v30132",
-    "id": "r167754",
-    "released": "2026-11-14",
-    "title": "Fate/Empire of Dirt Complete"
-  },
-  {
     "vid": "v581",
     "id": "r170271",
     "released": "2026-11-15",
@@ -288,6 +264,12 @@
     "title": "시크릿 썸"
   },
   {
+    "vid": "v63082",
+    "id": "r171300",
+    "released": "2026-11-26",
+    "title": "小金井荘と金色の揚羽蝶 with サウンドトラック"
+  },
+  {
     "vid": "v59728",
     "id": "r142812",
     "released": "2026-11-27",
@@ -448,6 +430,12 @@
     "id": "r170441",
     "released": "2026-12-03",
     "title": "姫君は優雅に推理する"
+  },
+  {
+    "vid": "v69452",
+    "id": "r166622",
+    "released": "2026-12-04",
+    "title": "桂冠之人"
   },
   {
     "vid": "v63977",
@@ -1196,6 +1184,18 @@
   {
     "vid": "v24730",
     "id": "r147767",
+    "released": "2026",
+    "title": "Twilight's Folclore"
+  },
+  {
+    "vid": "v61872",
+    "id": "r147786",
+    "released": "2026",
+    "title": "与你的亿万次重逢"
+  },
+  {
+    "vid": "v24730",
+    "id": "r147798",
     "released": "2026",
     "title": "Twilight's Folclore"
   }
