@@ -1,11 +1,5 @@
 [
   {
-    "vid": "v66",
-    "id": "r168105",
-    "released": "2026-11-19",
-    "title": "CROSS†CHANNEL 交錯頻道 ~For all people~"
-  },
-  {
     "vid": "v777",
     "id": "r162278",
     "released": "2026-11-20",
@@ -366,12 +360,6 @@
     "title": "台灣霹靂火 Re:Burn"
   },
   {
-    "vid": "v60339",
-    "id": "r144421",
-    "released": "2026-12-02",
-    "title": "ミステリーアドベンチャー 犯人はメイド"
-  },
-  {
     "vid": "v68022",
     "id": "r163169",
     "released": "2026-12-02",
@@ -666,28 +654,10 @@
     "title": "HAPPY SAIN† SHEOL ~亡者少女マヤ~"
   },
   {
-    "vid": "v56156",
-    "id": "r135091",
-    "released": "2026-12",
-    "title": "海の果てと最後の夏 -Monochrome Iris-"
-  },
-  {
     "vid": "v60096",
     "id": "r143609",
     "released": "2026-12",
     "title": "メイド教育ー没落貴族・瑠璃川椿とメイドたちー"
-  },
-  {
-    "vid": "v62803",
-    "id": "r149947",
-    "released": "2026-12",
-    "title": "LIMINAL CAGE -銀の羊角亭-"
-  },
-  {
-    "vid": "v62803",
-    "id": "r149948",
-    "released": "2026-12",
-    "title": "LIMINAL CAGE-銀の羊角亭-"
   },
   {
     "vid": "v68126",
@@ -732,16 +702,16 @@
     "title": "落下道中"
   },
   {
+    "vid": "v71337",
+    "id": "r171766",
+    "released": "2026-12",
+    "title": "とりまよわよわクリニック"
+  },
+  {
     "vid": "v24207",
     "id": "r59413",
     "released": "2026",
     "title": "頭に爆弾 ~24時間以内にSEXしないと死んじゃう!~"
-  },
-  {
-    "vid": "v26012",
-    "id": "r87183",
-    "released": "2026",
-    "title": "蘭島物語2：奇滄的幻海"
   },
   {
     "vid": "v36005",
@@ -780,18 +750,6 @@
     "title": "Nowhere Manor"
   },
   {
-    "vid": "v46569",
-    "id": "r111672",
-    "released": "2026",
-    "title": "メルト・アウェイ"
-  },
-  {
-    "vid": "v47849",
-    "id": "r114941",
-    "released": "2026",
-    "title": "梦之彼方-fate prologue"
-  },
-  {
     "vid": "v47953",
     "id": "r115186",
     "released": "2026",
@@ -822,28 +780,10 @@
     "title": "False Spider"
   },
   {
-    "vid": "v52251",
-    "id": "r126286",
-    "released": "2026",
-    "title": "赝作 次元契约 Others"
-  },
-  {
-    "vid": "v52557",
-    "id": "r127029",
-    "released": "2026",
-    "title": "爱之巢"
-  },
-  {
     "vid": "v52836",
     "id": "r127624",
     "released": "2026",
     "title": "Depth Loop"
-  },
-  {
-    "vid": "v32185",
-    "id": "r128192",
-    "released": "2026",
-    "title": "夢見た少女のニルヴァーナ Re:Route"
   },
   {
     "vid": "v53618",
@@ -880,12 +820,6 @@
     "id": "r131936",
     "released": "2026",
     "title": "ホロウドライヴ"
-  },
-  {
-    "vid": "v54903",
-    "id": "r132329",
-    "released": "2026",
-    "title": "恋爱泡馍!青春老陕"
   },
   {
     "vid": "v55062",
@@ -1056,12 +990,6 @@
     "title": "淀み海の溺れ唄"
   },
   {
-    "vid": "v59817",
-    "id": "r143013",
-    "released": "2026",
-    "title": "众星入海"
-  },
-  {
     "vid": "v59928",
     "id": "r143244",
     "released": "2026",
@@ -1194,9 +1122,81 @@
     "title": "くらげのがっこう"
   },
   {
-    "vid": "v62863",
-    "id": "r150103",
+    "vid": "v63218",
+    "id": "r150987",
     "released": "2026",
-    "title": "唐宫诗与谋"
+    "title": "天使の盆帰り"
+  },
+  {
+    "vid": "v63268",
+    "id": "r151116",
+    "released": "2026",
+    "title": "終末の明日亭で乾杯を。"
+  },
+  {
+    "vid": "v16743",
+    "id": "r151138",
+    "released": "2026",
+    "title": "Lucy -The Eternity After-"
+  },
+  {
+    "vid": "v63579",
+    "id": "r152257",
+    "released": "2026",
+    "title": "草莓味儿"
+  },
+  {
+    "vid": "v18842",
+    "id": "r152397",
+    "released": "2026",
+    "title": "Floral Flowlove"
+  },
+  {
+    "vid": "v63824",
+    "id": "r152888",
+    "released": "2026",
+    "title": "不佳乐队"
+  },
+  {
+    "vid": "v43794",
+    "id": "r154254",
+    "released": "2026",
+    "title": "Short Short Fictions"
+  },
+  {
+    "vid": "v64675",
+    "id": "r155136",
+    "released": "2026",
+    "title": "KORA"
+  },
+  {
+    "vid": "v61415",
+    "id": "r155439",
+    "released": "2026",
+    "title": "勇者の選択肢がおかしい"
+  },
+  {
+    "vid": "v64909",
+    "id": "r155728",
+    "released": "2026",
+    "title": "超时空怪盗"
+  },
+  {
+    "vid": "v65467",
+    "id": "r156794",
+    "released": "2026",
+    "title": "你，与我的明天"
+  },
+  {
+    "vid": "v65917",
+    "id": "r157971",
+    "released": "2026",
+    "title": "ファントム・ラポール -インテルメッツォ-"
+  },
+  {
+    "vid": "v66271",
+    "id": "r159079",
+    "released": "2026",
+    "title": "魏识的夜晚"
   }
 ]
