@@ -1,119 +1,5 @@
 [
   {
-    "vid": "v11857",
-    "id": "r138872",
-    "released": "2026-11-26",
-    "title": "MagicalCharming!"
-  },
-  {
-    "vid": "v54601",
-    "id": "r149684",
-    "released": "2026-11-26",
-    "title": "Stealing Them Softly"
-  },
-  {
-    "vid": "v63082",
-    "id": "r150715",
-    "released": "2026-11-26",
-    "title": "小金井荘と金色の揚羽蝶"
-  },
-  {
-    "vid": "v63082",
-    "id": "r150721",
-    "released": "2026-11-26",
-    "title": "小金井荘と金色の揚羽蝶"
-  },
-  {
-    "vid": "v46543",
-    "id": "r152892",
-    "released": "2026-11-26",
-    "title": "Everlasting Flowers - Where there is a will, there is a way"
-  },
-  {
-    "vid": "v55002",
-    "id": "r160483",
-    "released": "2026-11-26",
-    "title": "ハッピーウィークエンド"
-  },
-  {
-    "vid": "v55002",
-    "id": "r160484",
-    "released": "2026-11-26",
-    "title": "ハッピーウィークエンド"
-  },
-  {
-    "vid": "v63082",
-    "id": "r167083",
-    "released": "2026-11-26",
-    "title": "小金井荘と金色の揚羽蝶"
-  },
-  {
-    "vid": "v63082",
-    "id": "r167084",
-    "released": "2026-11-26",
-    "title": "小金井荘と金色の揚羽蝶"
-  },
-  {
-    "vid": "v24100",
-    "id": "r167440",
-    "released": "2026-11-26",
-    "title": "Subway: 0% Escape"
-  },
-  {
-    "vid": "v63082",
-    "id": "r167813",
-    "released": "2026-11-26",
-    "title": "小金井荘と金色の揚羽蝶"
-  },
-  {
-    "vid": "v63082",
-    "id": "r167815",
-    "released": "2026-11-26",
-    "title": "小金井荘と金色の揚羽蝶 sprite Limited Edition"
-  },
-  {
-    "vid": "v65042",
-    "id": "r168693",
-    "released": "2026-11-26",
-    "title": "楽園追放 –The Stellar Angel–"
-  },
-  {
-    "vid": "v65042",
-    "id": "r168873",
-    "released": "2026-11-26",
-    "title": "楽園追放 –The Stellar Angel–"
-  },
-  {
-    "vid": "v65042",
-    "id": "r169085",
-    "released": "2026-11-26",
-    "title": "楽園追放 –The Stellar Angel– Limited Edition"
-  },
-  {
-    "vid": "v23501",
-    "id": "r169836",
-    "released": "2026-11-26",
-    "title": "タマユラミライ"
-  },
-  {
-    "vid": "v16238",
-    "id": "r171162",
-    "released": "2026-11-26",
-    "title": "快盗天使ツインエンジェル ~時とセカイの迷宮~ Re:birth/Re:light"
-  },
-  {
-    "vid": "v52635",
-    "id": "r171163",
-    "released": "2026-11-26",
-    "title": "시크릿 썸"
-  },
-  {
-    "vid": "v63082",
-    "id": "r171300",
-    "released": "2026-11-26",
-    "title": "小金井荘と金色の揚羽蝶 with サウンドトラック"
-  },
-  {
     "vid": "v59728",
     "id": "r142812",
     "released": "2026-11-27",
@@ -376,6 +262,12 @@
     "id": "r163974",
     "released": "2026-12-09",
     "title": "Sugar Lies"
+  },
+  {
+    "vid": "v71619",
+    "id": "r169414",
+    "released": "2026-12-11",
+    "title": "ナツノカナタ ―PROLOGUE－"
   },
   {
     "vid": "v66140",
@@ -768,22 +660,10 @@
     "title": "Depth Loop"
   },
   {
-    "vid": "v53618",
-    "id": "r129421",
-    "released": "2026",
-    "title": "禁忌少女的輪迴之夜"
-  },
-  {
     "vid": "v53726",
     "id": "r129689",
     "released": "2026",
     "title": "世紀末之詩"
-  },
-  {
-    "vid": "v54032",
-    "id": "r130382",
-    "released": "2026",
-    "title": "Inside Utopia"
   },
   {
     "vid": "v54428",
@@ -1198,5 +1078,125 @@
     "id": "r163047",
     "released": "2026",
     "title": "Precinct IX"
+  },
+  {
+    "vid": "v68203",
+    "id": "r163626",
+    "released": "2026",
+    "title": "留在四月以后"
+  },
+  {
+    "vid": "v61533",
+    "id": "r164738",
+    "released": "2026",
+    "title": "けものティータイム"
+  },
+  {
+    "vid": "v61533",
+    "id": "r164740",
+    "released": "2026",
+    "title": "けものティータイム"
+  },
+  {
+    "vid": "v52836",
+    "id": "r165025",
+    "released": "2026",
+    "title": "Depth Loop"
+  },
+  {
+    "vid": "v69626",
+    "id": "r166987",
+    "released": "2026",
+    "title": "死んでも継なげ"
+  },
+  {
+    "vid": "v24100",
+    "id": "r167441",
+    "released": "2026",
+    "title": "Subway: 0% Escape"
+  },
+  {
+    "vid": "v69815",
+    "id": "r167443",
+    "released": "2026",
+    "title": "永恒少女和天使"
+  },
+  {
+    "vid": "v69896",
+    "id": "r167610",
+    "released": "2026",
+    "title": "信息素留白"
+  },
+  {
+    "vid": "v69996",
+    "id": "r167922",
+    "released": "2026",
+    "title": "Between the notes"
+  },
+  {
+    "vid": "v57940",
+    "id": "r168088",
+    "released": "2026",
+    "title": "후즈 마이 마니또"
+  },
+  {
+    "vid": "v55620",
+    "id": "r133932",
+    "released": "2027-01-05",
+    "title": "橘香仲夏"
+  },
+  {
+    "vid": "v52702",
+    "id": "r171054",
+    "released": "2027-01-08",
+    "title": "恋愛、はじめまして"
+  },
+  {
+    "vid": "v59267",
+    "id": "r141619",
+    "released": "2027-01-14",
+    "title": "スーパーダンガンロンパ２×２"
+  },
+  {
+    "vid": "v59267",
+    "id": "r150643",
+    "released": "2027-01-14",
+    "title": "スーパーダンガンロンパ２×２ Psycho Tropical Vacation Package"
+  },
+  {
+    "vid": "v59267",
+    "id": "r150644",
+    "released": "2027-01-14",
+    "title": "スーパーダンガンロンパ２×２ Psycho Tropical Vacation Package"
+  },
+  {
+    "vid": "v59267",
+    "id": "r150645",
+    "released": "2027-01-14",
+    "title": "スーパーダンガンロンパ２×２ Psycho Tropical Vacation Package"
+  },
+  {
+    "vid": "v59267",
+    "id": "r150646",
+    "released": "2027-01-14",
+    "title": "スーパーダンガンロンパ２×２ Psycho Tropical Vacation Package"
+  },
+  {
+    "vid": "v59267",
+    "id": "r166186",
+    "released": "2027-01-14",
+    "title": "スーパーダンガンロンパ２×２"
+  },
+  {
+    "vid": "v59267",
+    "id": "r166187",
+    "released": "2027-01-14",
+    "title": "スーパーダンガンロンパ２×２"
+  },
+  {
+    "vid": "v59267",
+    "id": "r166189",
+    "released": "2027-01-14",
+    "title": "スーパーダンガンロンパ２×２"
   }
 ]
