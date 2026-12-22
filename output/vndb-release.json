@@ -1,17 +1,5 @@
 [
   {
-    "vid": "v9198",
-    "id": "r49935",
-    "released": "2026-12-07",
-    "title": "Harukuru. - Spring has come true?"
-  },
-  {
-    "vid": "v71204",
-    "id": "r172172",
-    "released": "2026-12-07",
-    "title": "The Wormchelor: A Dating Show for Worms"
-  },
-  {
     "vid": "v68355",
     "id": "r163974",
     "released": "2026-12-09",
@@ -264,6 +252,18 @@
     "title": "黄昏幻形者 - 18+ Patch"
   },
   {
+    "vid": "v71970",
+    "id": "r173366",
+    "released": "2026-12-18",
+    "title": "借金天国"
+  },
+  {
+    "vid": "v71970",
+    "id": "r173367",
+    "released": "2026-12-18",
+    "title": "借金天国"
+  },
+  {
     "vid": "v3091",
     "id": "r103321",
     "released": "2026-12-20",
@@ -276,10 +276,22 @@
     "title": "CHAOS;CHILD Love Chu☆Chu!!"
   },
   {
+    "vid": "v70398",
+    "id": "r169419",
+    "released": "2026-12-20",
+    "title": "理想の妹はゲームの中にしかいない"
+  },
+  {
     "vid": "v17",
     "id": "r173269",
     "released": "2026-12-20",
     "title": "Ever17 -the out of infinity-"
+  },
+  {
+    "vid": "v62700",
+    "id": "r149697",
+    "released": "2026-12-21",
+    "title": "グリザイア 集結の百果 -LES RASSEMBLEMENT CENT FRUITS DE LA GRISAIA-"
   },
   {
     "vid": "v48532",
@@ -288,10 +300,22 @@
     "title": "虹彩都市"
   },
   {
+    "vid": "v54846",
+    "id": "r173385",
+    "released": "2026-12-21",
+    "title": "이클립스 : Special Forces"
+  },
+  {
     "vid": "v67244",
     "id": "r172213",
     "released": "2026-12-23",
     "title": "Mary, and Xmas... -メアリー・アンド・クリスマス-"
+  },
+  {
+    "vid": "v60663",
+    "id": "r151393",
+    "released": "2026-12-24",
+    "title": "超次元恋人!!"
   },
   {
     "vid": "v69457",
@@ -496,12 +520,6 @@
     "id": "r168781",
     "released": "2026-12",
     "title": "余白之径"
-  },
-  {
-    "vid": "v70398",
-    "id": "r169419",
-    "released": "2026-12",
-    "title": "理想の妹はゲームの中にしかいない"
   },
   {
     "vid": "v16395",
@@ -840,12 +858,6 @@
     "title": "沙糖蜜恋"
   },
   {
-    "vid": "v62700",
-    "id": "r149697",
-    "released": "2026",
-    "title": "グリザイア 集結の百果 -LES RASSEMBLEMENT CENT FRUITS DE LA GRISAIA-"
-  },
-  {
     "vid": "v62741",
     "id": "r149801",
     "released": "2026",
@@ -1044,6 +1056,12 @@
     "title": "恋愛、はじめまして"
   },
   {
+    "vid": "v66987",
+    "id": "r173375",
+    "released": "2027-01-08",
+    "title": "Pussy Penthouse"
+  },
+  {
     "vid": "v7679",
     "id": "r141619",
     "released": "2027-01-14",
@@ -1180,23 +1198,5 @@
     "id": "r172374",
     "released": "2027-01-14",
     "title": "スーパーダンガンロンパ２×２"
-  },
-  {
-    "vid": "v7679",
-    "id": "r172375",
-    "released": "2027-01-14",
-    "title": "スーパーダンガンロンパ２×２"
-  },
-  {
-    "vid": "v7679",
-    "id": "r172377",
-    "released": "2027-01-14",
-    "title": "スーパーダンガンロンパ２×２"
-  },
-  {
-    "vid": "v7679",
-    "id": "r172379",
-    "released": "2027-01-14",
-    "title": "スーパーダンガンロンパ２×２ NA"
   }
 ]
