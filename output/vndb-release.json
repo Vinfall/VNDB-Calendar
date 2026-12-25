@@ -294,12 +294,6 @@
     "title": "雨落于无声之处"
   },
   {
-    "vid": "v62700",
-    "id": "r149697",
-    "released": "2026-12-21",
-    "title": "グリザイア 集結の百果 -LES RASSEMBLEMENT CENT FRUITS DE LA GRISAIA-"
-  },
-  {
     "vid": "v48532",
     "id": "r171232",
     "released": "2026-12-21",
@@ -1198,5 +1192,11 @@
     "id": "r170285",
     "released": "2027-01-14",
     "title": "スーパーダンガンロンパ２×２"
+  },
+  {
+    "vid": "v63987",
+    "id": "r170936",
+    "released": "2027-01-14",
+    "title": "Sovereign Tower"
   }
 ]
