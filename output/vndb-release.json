@@ -1,53 +1,5 @@
 [
   {
-    "vid": "v562",
-    "id": "r138443",
-    "released": "2026-12-17",
-    "title": "Sakura no Uta -To Dance Over the Cherry Blossoms"
-  },
-  {
-    "vid": "v562",
-    "id": "r160476",
-    "released": "2026-12-17",
-    "title": "Sakura no Uta -To Dance Over the Cherry Blossoms-"
-  },
-  {
-    "vid": "v562",
-    "id": "r160486",
-    "released": "2026-12-17",
-    "title": "Sakura no Uta -To Dance Over the Cherry Blossoms- - 18+ Patch"
-  },
-  {
-    "vid": "v61533",
-    "id": "r164738",
-    "released": "2026-12-17",
-    "title": "けものティータイム"
-  },
-  {
-    "vid": "v69290",
-    "id": "r166250",
-    "released": "2026-12-17",
-    "title": "さくらいろプリズム Beyond the Bloom"
-  },
-  {
-    "vid": "v22190",
-    "id": "r170143",
-    "released": "2026-12-17",
-    "title": "フルボッコようちえん-CLASSIC REMASTER-"
-  },
-  {
-    "vid": "v12256",
-    "id": "r172347",
-    "released": "2026-12-17",
-    "title": "红楼梦：林黛玉与北静王"
-  },
-  {
-    "vid": "v562",
-    "id": "r173247",
-    "released": "2026-12-17",
-    "title": "サクラノ詩－櫻の森の上を舞う－"
-  },
-  {
     "vid": "v56820",
     "id": "r136692",
     "released": "2026-12-18",
@@ -486,16 +438,16 @@
     "title": "越界恋人!!"
   },
   {
+    "vid": "v24100",
+    "id": "r167441",
+    "released": "2026-12-31",
+    "title": "Subway: 0% Escape"
+  },
+  {
     "vid": "v57940",
     "id": "r168088",
     "released": "2026-12-31",
     "title": "후즈 마이 마니또"
-  },
-  {
-    "vid": "v71664",
-    "id": "r172573",
-    "released": "2026-12-31",
-    "title": "海底列車と星クラゲ"
   },
   {
     "vid": "v5302",
@@ -510,280 +462,10 @@
     "title": "越界恋人!! - 18+ Patch"
   },
   {
-    "vid": "v70221",
-    "id": "r168781",
-    "released": "2026-12",
-    "title": "余白之径"
-  },
-  {
-    "vid": "v16395",
-    "id": "r170145",
-    "released": "2026-12",
-    "title": "CHARON CLASSIC REMASTER COLLECTION Vol.1"
-  },
-  {
-    "vid": "v71311",
-    "id": "r171663",
-    "released": "2026-12",
-    "title": "落下道中"
-  },
-  {
-    "vid": "v24207",
-    "id": "r59413",
-    "released": "2026",
-    "title": "頭に爆弾 ~24時間以内にSEXしないと死んじゃう!~"
-  },
-  {
-    "vid": "v36005",
-    "id": "r91486",
-    "released": "2026",
-    "title": "天狐札记"
-  },
-  {
-    "vid": "v36662",
-    "id": "r93117",
-    "released": "2026",
-    "title": "无垢之恋：绽放于春之花海"
-  },
-  {
-    "vid": "v41473",
-    "id": "r101548",
-    "released": "2026",
-    "title": "维罗瓦年代记：绯红之狼"
-  },
-  {
-    "vid": "v47953",
-    "id": "r115186",
-    "released": "2026",
-    "title": "Teacher Seduction"
-  },
-  {
-    "vid": "v52237",
-    "id": "r126261",
-    "released": "2026",
-    "title": "False Spider"
-  },
-  {
-    "vid": "v54428",
-    "id": "r131189",
-    "released": "2026",
-    "title": "ザワークラウトの中で自転車を漕ぐ"
-  },
-  {
-    "vid": "v54769",
-    "id": "r131936",
-    "released": "2026",
-    "title": "ホロウドライヴ"
-  },
-  {
-    "vid": "v55062",
-    "id": "r132671",
-    "released": "2026",
-    "title": "Nolean: The Space Bartender"
-  },
-  {
-    "vid": "v55910",
-    "id": "r134693",
-    "released": "2026",
-    "title": "恋途之夜"
-  },
-  {
-    "vid": "v56867",
-    "id": "r136834",
-    "released": "2026",
-    "title": "Darkness and Desire"
-  },
-  {
-    "vid": "v56991",
-    "id": "r137094",
-    "released": "2026",
-    "title": "上位存在の命運は私が握るものとする"
-  },
-  {
-    "vid": "v58020",
-    "id": "r139438",
-    "released": "2026",
-    "title": "ドラ・コンカフェ2"
-  },
-  {
-    "vid": "v58268",
-    "id": "r139495",
-    "released": "2026",
-    "title": "おわりのまえに"
-  },
-  {
-    "vid": "v58496",
-    "id": "r139974",
-    "released": "2026",
-    "title": "残阳 1645/1937"
-  },
-  {
-    "vid": "v58592",
-    "id": "r140173",
-    "released": "2026",
-    "title": "Making Lovely / メイキング・ラブリー"
-  },
-  {
-    "vid": "v58592",
-    "id": "r140174",
-    "released": "2026",
-    "title": "メイキング・ラブリー 18+ Adult Only Content"
-  },
-  {
-    "vid": "v58723",
-    "id": "r140463",
-    "released": "2026",
-    "title": "지킬을 위하여"
-  },
-  {
-    "vid": "v59036",
-    "id": "r141097",
-    "released": "2026",
-    "title": "失败作 Wrecked"
-  },
-  {
-    "vid": "v59191",
-    "id": "r141428",
-    "released": "2026",
-    "title": "蘭因"
-  },
-  {
-    "vid": "v59264",
-    "id": "r141620",
-    "released": "2026",
-    "title": "临界吸引力"
-  },
-  {
-    "vid": "v59584",
-    "id": "r142542",
-    "released": "2026",
-    "title": "可惜夜の彼女"
-  },
-  {
-    "vid": "v59601",
-    "id": "r142781",
-    "released": "2026",
-    "title": "淀み海の溺れ唄"
-  },
-  {
-    "vid": "v60137",
-    "id": "r143698",
-    "released": "2026",
-    "title": "It Was That Summer"
-  },
-  {
-    "vid": "v60492",
-    "id": "r144727",
-    "released": "2026",
-    "title": "ホオズキの厄災"
-  },
-  {
-    "vid": "v60476",
-    "id": "r146582",
-    "released": "2026",
-    "title": "Atana"
-  },
-  {
-    "vid": "v21495",
-    "id": "r146669",
-    "released": "2026",
-    "title": "My Little Sister Is an Angel"
-  },
-  {
-    "vid": "v61872",
-    "id": "r147786",
-    "released": "2026",
-    "title": "与你的亿万次重逢"
-  },
-  {
-    "vid": "v53726",
-    "id": "r147997",
-    "released": "2026",
-    "title": "世紀末之詩 - Modian Campaign"
-  },
-  {
-    "vid": "v62021",
-    "id": "r148064",
-    "released": "2026",
-    "title": "沙糖蜜恋"
-  },
-  {
-    "vid": "v63218",
-    "id": "r150987",
-    "released": "2026",
-    "title": "天使の盆帰り"
-  },
-  {
-    "vid": "v63268",
-    "id": "r151116",
-    "released": "2026",
-    "title": "終末の明日亭で乾杯を。"
-  },
-  {
-    "vid": "v63824",
-    "id": "r152888",
-    "released": "2026",
-    "title": "不佳乐队"
-  },
-  {
-    "vid": "v64675",
-    "id": "r155136",
-    "released": "2026",
-    "title": "KORA"
-  },
-  {
-    "vid": "v65467",
-    "id": "r156794",
-    "released": "2026",
-    "title": "你，与我的明天"
-  },
-  {
-    "vid": "v67046",
-    "id": "r160843",
-    "released": "2026",
-    "title": "魅魔派遣忙线中"
-  },
-  {
-    "vid": "v67558",
-    "id": "r162171",
-    "released": "2026",
-    "title": "Starry - 伴你同行"
-  },
-  {
-    "vid": "v68203",
-    "id": "r163626",
-    "released": "2026",
-    "title": "留在四月以后"
-  },
-  {
-    "vid": "v68238",
-    "id": "r163726",
-    "released": "2026",
-    "title": "虞州的罪羊"
-  },
-  {
-    "vid": "v61533",
-    "id": "r164740",
-    "released": "2026",
-    "title": "けものティータイム"
-  },
-  {
-    "vid": "v69626",
-    "id": "r166987",
-    "released": "2026",
-    "title": "死んでも継なげ"
-  },
-  {
-    "vid": "v24100",
-    "id": "r167441",
-    "released": "2026",
-    "title": "Subway: 0% Escape"
-  },
-  {
-    "vid": "v69815",
-    "id": "r167443",
-    "released": "2026",
-    "title": "永恒少女和天使"
+    "vid": "v72292",
+    "id": "r175044",
+    "released": "2026-12-31",
+    "title": "Too Bad You're Stuck with Me!"
   },
   {
     "vid": "v68202",
@@ -802,12 +484,6 @@
     "id": "r146586",
     "released": "2027-01-06",
     "title": "Божественная Новелла"
-  },
-  {
-    "vid": "v72163",
-    "id": "r174586",
-    "released": "2027-01-07",
-    "title": "You'll Always Be the Right Choice"
   },
   {
     "vid": "v46539",
@@ -1198,5 +874,329 @@
     "id": "r170553",
     "released": "2027-01-29",
     "title": "王様恋愛 ミニファンディスク ロイヤルスイート"
+  },
+  {
+    "vid": "v70829",
+    "id": "r170569",
+    "released": "2027-01-29",
+    "title": "鬼チンＶＳ ~隣の家の幸せ妻~"
+  },
+  {
+    "vid": "v70829",
+    "id": "r170570",
+    "released": "2027-01-29",
+    "title": "鬼チンＶＳ ~隣の家の幸せ妻~"
+  },
+  {
+    "vid": "v70827",
+    "id": "r171140",
+    "released": "2027-01-29",
+    "title": "王様恋愛 ミニファンディスク ロイヤルスイート"
+  },
+  {
+    "vid": "v71104",
+    "id": "r171171",
+    "released": "2027-01-29",
+    "title": "へっぽこチョロいぞ放課後のこっくりさん! ~がんばるこっくりさんはえっちぃ巨乳幽霊~"
+  },
+  {
+    "vid": "v71104",
+    "id": "r171173",
+    "released": "2027-01-29",
+    "title": "へっぽこチョロいぞ放課後のこっくりさん! ~がんばるこっくりさんはえっちぃ巨乳幽霊~"
+  },
+  {
+    "vid": "v70827",
+    "id": "r173613",
+    "released": "2027-01-29",
+    "title": "王様恋愛 ミニファンディスク ロイヤルスイート"
+  },
+  {
+    "vid": "v16395",
+    "id": "r170145",
+    "released": "2027-01-31",
+    "title": "CHARON CLASSIC REMASTER COLLECTION Vol.1"
+  },
+  {
+    "vid": "v52146",
+    "id": "r126027",
+    "released": "2027-01",
+    "title": "私たちフェイクマリッジ?"
+  },
+  {
+    "vid": "v63122",
+    "id": "r150810",
+    "released": "2027-01",
+    "title": "えんぜる・いん・いんふぇるの"
+  },
+  {
+    "vid": "v45507",
+    "id": "r164501",
+    "released": "2027-01",
+    "title": "Mediterranea Inferno"
+  },
+  {
+    "vid": "v45507",
+    "id": "r164502",
+    "released": "2027-01",
+    "title": "Mediterranea Inferno"
+  },
+  {
+    "vid": "v48144",
+    "id": "r168607",
+    "released": "2027-01",
+    "title": "あさがま~朝からずっとおしっこがまん~"
+  },
+  {
+    "vid": "v70530",
+    "id": "r169814",
+    "released": "2027-01",
+    "title": "月依花恋"
+  },
+  {
+    "vid": "v71052",
+    "id": "r170997",
+    "released": "2027-01",
+    "title": "おやすみ、カンパネルラ。"
+  },
+  {
+    "vid": "v50215",
+    "id": "r163899",
+    "released": "2027-02-03",
+    "title": "AMAKANO 3"
+  },
+  {
+    "vid": "v50215",
+    "id": "r163901",
+    "released": "2027-02-03",
+    "title": "AMAKANO 3 - 18+ Patch"
+  },
+  {
+    "vid": "v50215",
+    "id": "r164675",
+    "released": "2027-02-03",
+    "title": "AMAKANO 3"
+  },
+  {
+    "vid": "v58538",
+    "id": "r172423",
+    "released": "2027-02-04",
+    "title": "BatteryNote"
+  },
+  {
+    "vid": "v33036",
+    "id": "r166954",
+    "released": "2027-02-09",
+    "title": "Ambitious Mission"
+  },
+  {
+    "vid": "v33036",
+    "id": "r167568",
+    "released": "2027-02-09",
+    "title": "Ambitious Mission"
+  },
+  {
+    "vid": "v61644",
+    "id": "r147300",
+    "released": "2027-02-11",
+    "title": "Endless Monday: In Progress"
+  },
+  {
+    "vid": "v58598",
+    "id": "r150785",
+    "released": "2027-02-12",
+    "title": "その許嫁は初恋を知らない- The Complete Bride -"
+  },
+  {
+    "vid": "v35899",
+    "id": "r164500",
+    "released": "2027-02-18",
+    "title": "END OF SUMMER"
+  },
+  {
+    "vid": "v58598",
+    "id": "r170668",
+    "released": "2027-02-20",
+    "title": "その許嫁(よめ)は初恋を知らない"
+  },
+  {
+    "vid": "v60176",
+    "id": "r146860",
+    "released": "2027-02-22",
+    "title": "天使機構執行部魂救済課"
+  },
+  {
+    "vid": "v66531",
+    "id": "r159615",
+    "released": "2027-02-23",
+    "title": "无休夏日综合征"
+  },
+  {
+    "vid": "v69052",
+    "id": "r165680",
+    "released": "2027-02-25",
+    "title": "あじゅ~るメモリア"
+  },
+  {
+    "vid": "v46116",
+    "id": "r168704",
+    "released": "2027-02-25",
+    "title": "D.C.5 ~ダ・カーポ5~  フューチャーリンク"
+  },
+  {
+    "vid": "v46116",
+    "id": "r168705",
+    "released": "2027-02-25",
+    "title": "D.C.5 ~ダ・カーポ5~  フューチャーリンク"
+  },
+  {
+    "vid": "v69052",
+    "id": "r168707",
+    "released": "2027-02-25",
+    "title": "あじゅ~るメモリア"
+  },
+  {
+    "vid": "v50215",
+    "id": "r147723",
+    "released": "2027-02-26",
+    "title": "アマカノ３~Perfect Edition~"
+  },
+  {
+    "vid": "v50215",
+    "id": "r170113",
+    "released": "2027-02-26",
+    "title": "アマカノ３~Perfect Edition~"
+  },
+  {
+    "vid": "v56633",
+    "id": "r170563",
+    "released": "2027-02-26",
+    "title": "小日向柚月と初夜したい ~本編＋アペンドパック~"
+  },
+  {
+    "vid": "v56633",
+    "id": "r170564",
+    "released": "2027-02-26",
+    "title": "小日向柚月と初夜したい ~本編＋アペンドパック~"
+  },
+  {
+    "vid": "v71104",
+    "id": "r171170",
+    "released": "2027-02-26",
+    "title": "へっぽこチョロいぞ放課後のこっくりさん! ~がんばるこっくりさんはえっちぃ巨乳幽霊~"
+  },
+  {
+    "vid": "v71104",
+    "id": "r171615",
+    "released": "2027-02-26",
+    "title": "へっぽこチョロいぞ放課後のこっくりさん! ~がんばるこっくりさんはえっちぃ巨乳幽霊~ こっくりさん抱き枕カバー付き"
+  },
+  {
+    "vid": "v52359",
+    "id": "r171617",
+    "released": "2027-02-26",
+    "title": "ナマイキ花子＆へっぽここっくりさん セット"
+  },
+  {
+    "vid": "v52359",
+    "id": "r171618",
+    "released": "2027-02-26",
+    "title": "ナマイキ花子＆へっぽここっくりさん セット こっくりさん抱き枕カバー付き"
+  },
+  {
+    "vid": "v71838",
+    "id": "r173073",
+    "released": "2027-02-26",
+    "title": "ハッピーウィークエンド ミニファンディスク Vol.01 椎名雪＆花咲小春"
+  },
+  {
+    "vid": "v22043",
+    "id": "r173315",
+    "released": "2027-02-26",
+    "title": "ヌキコレvol.122 カテキョしちゃお! ~ひとつ屋根の下、むひょひょ合宿生活~"
+  },
+  {
+    "vid": "v38070",
+    "id": "r173331",
+    "released": "2027-02-26",
+    "title": "Triangle コンプリートディスク9"
+  },
+  {
+    "vid": "v56156",
+    "id": "r135091",
+    "released": "2027-02",
+    "title": "海の果てと最後の夏 -Monochrome Iris-"
+  },
+  {
+    "vid": "v61046",
+    "id": "r145914",
+    "released": "2027-02",
+    "title": "죽어도 좋아!"
+  },
+  {
+    "vid": "v61443",
+    "id": "r146890",
+    "released": "2027-02",
+    "title": "グリモワール - The Lost Ritual"
+  },
+  {
+    "vid": "v69898",
+    "id": "r167613",
+    "released": "2027-02",
+    "title": "未春节"
+  },
+  {
+    "vid": "v42473",
+    "id": "r172775",
+    "released": "2027-02",
+    "title": "风敲门事件"
+  },
+  {
+    "vid": "v60435",
+    "id": "r172817",
+    "released": "2027-02",
+    "title": "恋しかるべき ~迷い家からの手紙~ DLC-01"
+  },
+  {
+    "vid": "v60435",
+    "id": "r172818",
+    "released": "2027-02",
+    "title": "恋しかるべき ~迷い家からの手紙~ DLC-02"
+  },
+  {
+    "vid": "v60435",
+    "id": "r172819",
+    "released": "2027-02",
+    "title": "恋しかるべき ~迷い家からの手紙~ DLC-03"
+  },
+  {
+    "vid": "v70541",
+    "id": "r169857",
+    "released": "2027-03-04",
+    "title": "Two Demon Catgirls: A Nocturne of Evil"
+  },
+  {
+    "vid": "v62972",
+    "id": "r150456",
+    "released": "2027-03-12",
+    "title": "在りし日のわたし達へ"
+  },
+  {
+    "vid": "v63060",
+    "id": "r150634",
+    "released": "2027-03-18",
+    "title": "Awakewood"
+  },
+  {
+    "vid": "v71968",
+    "id": "r173360",
+    "released": "2027-03-19",
+    "title": "The Girl Upstairs: She Moved In Because of a Leak"
+  },
+  {
+    "vid": "v7771",
+    "id": "r173392",
+    "released": "2027-03-24",
+    "title": "WHITE ALBUM2 Visual Enhanced"
   }
 ]
